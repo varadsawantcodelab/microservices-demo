@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: payment-service
-        image: your-docker-handle/payment-service:latest # Must be pushed to a registry
+        image: varadsawantdockerlab/payment-service:latest # Must be pushed to a registry
         ports:
         - containerPort: 4000
 ---
@@ -49,7 +49,7 @@ spec:
     spec:
       containers:
       - name: order-service
-        image: your-docker-handle/order-service:latest
+        image: varadsawantdockerlab/order-service:latest
         ports:
         - containerPort: 3000
 ---
@@ -84,7 +84,7 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: your-docker-handle/frontend:latest
+        image: varadsawantdockerlab/frontend:latest
         ports:
         - containerPort: 80
 ---
