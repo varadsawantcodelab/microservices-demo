@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: payment-service
-        image: varadsawantdockerlab/payment-service:latest # Must be pushed to a registry
+        image: varadsawantdockerlab/microservices-demo:payment-service # Must be pushed to a registry
         ports:
         - containerPort: 4000
 ---
@@ -49,7 +49,7 @@ spec:
     spec:
       containers:
       - name: order-service
-        image: varadsawantdockerlab/order-service:latest
+        image: varadsawantdockerlab/microservices-demo:order-service
         ports:
         - containerPort: 3000
 ---
@@ -84,7 +84,7 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: varadsawantdockerlab/frontend:latest
+        image: varadsawantdockerlab/microservices-demo:frontend
         ports:
         - containerPort: 80
 ---
