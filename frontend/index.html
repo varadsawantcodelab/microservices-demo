@@ -80,7 +80,7 @@
 
             try {
                 // We call the Order Service (External)
-                const response = await fetch('http://localhost:3000/create-order', {
+                const response = await fetch('http://order-service:3000/create-order', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({ amount: Math.floor(Math.random() * 100) + 10 })
